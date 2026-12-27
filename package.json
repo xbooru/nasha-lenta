@@ -1,0 +1,8 @@
+﻿{
+  "name": "nasha-lenta",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Наша лента — минимальная соцсеть: вход по почте, видео, лента, лайки, комментарии",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=20" }
+}
